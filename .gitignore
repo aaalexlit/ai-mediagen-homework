@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# HW1: keep JPEG copies, not the 1024px PNGs
+01-gpu-media-worker/runs/**/*.png

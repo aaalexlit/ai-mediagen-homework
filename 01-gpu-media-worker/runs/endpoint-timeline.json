@@ -1,0 +1,54 @@
+{
+  "endpoint_id": "aiendpoint-e00chdhnqb4axjrcnt",
+  "platform": "gpu-h100-sxm",
+  "cold_start_by": "objects-with-feelings",
+  "base_url": "https://port8000-kf7e2c683j97vz0.tunnel.applications.eu-north1.nebius.cloud",
+  "source": "Start operation (nebius ai endpoint operation list) and container logs (nebius ai endpoint logs --timestamps); the notebook's own timer hung on a URL-parsing bug, so the times come from Nebius' records",
+  "start_called_at": "2026-12-07T22:03:16.810Z",
+  "states": [
+    {
+      "state": "start operation created",
+      "at": "2026-12-07T22:03:16.810Z",
+      "elapsed_s": 0.0
+    },
+    {
+      "state": "Provisioning resources for the workload",
+      "at": "2026-12-07T22:03:19.816Z",
+      "elapsed_s": 3.0
+    },
+    {
+      "state": "Workload initialization started",
+      "at": "2026-12-07T22:04:49.079Z",
+      "elapsed_s": 92.3
+    },
+    {
+      "state": "Downloading container image",
+      "at": "2026-12-07T22:04:54.878Z",
+      "elapsed_s": 98.1
+    },
+    {
+      "state": "Starting workload container",
+      "at": "2026-12-07T22:05:59.139Z",
+      "elapsed_s": 162.3
+    },
+    {
+      "state": "loading Sana weights",
+      "at": "2026-12-07T22:06:05.719Z",
+      "elapsed_s": 168.9
+    },
+    {
+      "state": "ready in 48.4s (server), Uvicorn running",
+      "at": "2026-12-07T22:06:54.127Z",
+      "elapsed_s": 217.3
+    }
+  ],
+  "startup_s": 162.3,
+  "load_s": 55.0,
+  "ready_at": "2026-12-07T22:06:54.127Z",
+  "price": {
+    "usd_per_gpu_hour": 1.335,
+    "product": "Preemptible NVIDIA\u00ae H100 NVLink",
+    "effective_time": "2026-12-07T22:16:00Z",
+    "checked_at": "2026-12-07T22:17:07+00:00"
+  }
+}

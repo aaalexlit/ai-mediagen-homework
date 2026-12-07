@@ -1,0 +1,153 @@
+{
+  "run": "objects-with-feelings",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "endpoint": {
+    "id": "aiendpoint-e00chdhnqb4axjrcnt",
+    "platform": "gpu-h100-sxm",
+    "gpu": "H100",
+    "region": "eu-north1",
+    "preemptible": true
+  },
+  "settings": {
+    "size": "1024x1024",
+    "seed": 7,
+    "steps": 20,
+    "guidance_scale": 4.5
+  },
+  "cold_start": {
+    "start_called_at": "2026-12-07T22:03:16.810Z",
+    "states": [
+      {
+        "state": "start operation created",
+        "at": "2026-12-07T22:03:16.810Z",
+        "elapsed_s": 0.0
+      },
+      {
+        "state": "Provisioning resources for the workload",
+        "at": "2026-12-07T22:03:19.816Z",
+        "elapsed_s": 3.0
+      },
+      {
+        "state": "Workload initialization started",
+        "at": "2026-12-07T22:04:49.079Z",
+        "elapsed_s": 92.3
+      },
+      {
+        "state": "Downloading container image",
+        "at": "2026-12-07T22:04:54.878Z",
+        "elapsed_s": 98.1
+      },
+      {
+        "state": "Starting workload container",
+        "at": "2026-12-07T22:05:59.139Z",
+        "elapsed_s": 162.3
+      },
+      {
+        "state": "loading Sana weights",
+        "at": "2026-12-07T22:06:05.719Z",
+        "elapsed_s": 168.9
+      },
+      {
+        "state": "ready in 48.4s (server), Uvicorn running",
+        "at": "2026-12-07T22:06:54.127Z",
+        "elapsed_s": 217.3
+      }
+    ],
+    "startup_s": 162.3,
+    "load_s": 55.0,
+    "ready_at": "2026-12-07T22:06:54.127Z",
+    "cold_start_by": "objects-with-feelings"
+  },
+  "price": {
+    "usd_per_gpu_hour": 1.335,
+    "product": "Preemptible NVIDIA\u00ae H100 NVLink",
+    "effective_time": "2026-12-07T22:16:00Z",
+    "checked_at": "2026-12-07T22:17:07+00:00"
+  },
+  "latency_s": [
+    5.739,
+    1.867,
+    2.068,
+    1.903,
+    1.779,
+    1.973,
+    1.74,
+    1.791,
+    1.842,
+    1.797
+  ],
+  "median_s": 1.8545,
+  "cost": {
+    "marginal_compute_usd": 0.0006877104166666667,
+    "fixed_run_usd": 0.08058208333333333,
+    "projected_compute_usd_per_asset": {
+      "1": 0.08126979375,
+      "10": 0.008745918750000001,
+      "100": 0.00149353125,
+      "1000": 0.0007682925
+    },
+    "breakeven_assets": null
+  },
+  "assets": [
+    {
+      "file": "01-coffee-mug.png",
+      "bytes": 1307837,
+      "sha256": "59ecf0b409f853f32320fb71910f49b86c1343c18dc2a2439c217e169d3699b7",
+      "prompt": "A cute coffee mug character with a face and tiny arms, exhausted on a Monday morning, droopy eyes, sighing steam, on a kitchen counter, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel grey-blue background, no text"
+    },
+    {
+      "file": "02-toaster.png",
+      "bytes": 1121820,
+      "sha256": "ff888045862eb29429d97fed0110e7e49633b892b903aa2a82bf063769e8426a",
+      "prompt": "A cute toaster character with a face and tiny arms, madly in love, heart-shaped toast popping out, next to a shy butter dish, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel rose background, no text"
+    },
+    {
+      "file": "03-umbrella.png",
+      "bytes": 1497086,
+      "sha256": "e119570abab7ddf0a9a66f1eae26fc9f360c38197b76a5c00e702e34a8f7bed5",
+      "prompt": "A cute umbrella character with a face and tiny arms, nervous before its first rainstorm, trembling, by a window with dark clouds outside, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel slate background, no text"
+    },
+    {
+      "file": "04-old-armchair.png",
+      "bytes": 1198196,
+      "sha256": "180de081b8e2ce83b77157bf9ab7a72831f6ce59e48c6cfdf015ee940faa90e1",
+      "prompt": "A cute old armchair character with a face and tiny arms, proud and dignified, chin up, in a cozy living room, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel mustard background, no text"
+    },
+    {
+      "file": "05-single-striped-sock.png",
+      "bytes": 1244576,
+      "sha256": "e7ea2e299c3435e86e48a1e7dc6a0c6fe0461e09949be27b52f62c377a86253b",
+      "prompt": "A cute single striped sock character with a face and tiny arms, jealous, glaring at a matching pair of socks, on a laundry pile, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel lilac background, no text"
+    },
+    {
+      "file": "06-smartphone.png",
+      "bytes": 1281821,
+      "sha256": "e028eb6c6f3919fd13c768a630d181a5d5933766b8ea3a8328e5d0786f1be3df",
+      "prompt": "A cute smartphone character with a face and tiny arms, panicking at 1 percent battery, sweating, on a nightstand far from its charger, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel pale red background, no text"
+    },
+    {
+      "file": "07-last-cookie-in-a-glass-jar.png",
+      "bytes": 1122163,
+      "sha256": "b0bdfde0d13fe6b187fefab7568eee2a3b9dc47cd5f251ebb57d20ccffddb1f1",
+      "prompt": "A cute last cookie in a glass jar character with a face and tiny arms, lonely, looking around the empty jar, on a kitchen shelf, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel warm beige background, no text"
+    },
+    {
+      "file": "08-vacuum-cleaner.png",
+      "bytes": 779440,
+      "sha256": "3eca9baad091cd8a7e88d5610b086bc2a46fb8caa26a6bd6662bb57a81106458",
+      "prompt": "A cute vacuum cleaner character with a face and tiny arms, smug and satisfied after cleaning, on a spotless rug, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel mint background, no text"
+    },
+    {
+      "file": "09-suitcase.png",
+      "bytes": 1057259,
+      "sha256": "457db6ace1fc6dbbd7e6c592cac3c70d1af0d38ea6c26a6d0f83d84d89985800",
+      "prompt": "A cute suitcase character with a face and tiny arms, bursting with excitement before a holiday, by the front door with a sun hat on top, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel sky blue background, no text"
+    },
+    {
+      "file": "10-ice-cream-cone.png",
+      "bytes": 981683,
+      "sha256": "bbad67ddcad0d9bb091891c734147be0be061c03b7b05801ce5c7851fb9f6536",
+      "prompt": "A cute ice cream cone character with a face and tiny arms, heartbroken while melting, in bright summer sunshine, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel peach background, no text"
+    }
+  ]
+}
