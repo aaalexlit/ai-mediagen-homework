@@ -24,7 +24,7 @@ So take 2 uses a model that doesn't fit an H100 at all, and runs it the batch wa
 ![Objects with Feelings, FLUX.2 [dev]](runs/objects-with-feelings-job/objects-20261208t202219z/contact-sheet-flux2-dev.jpg)
 
 Notebook: [`objects-with-feelings-job.ipynb`](objects-with-feelings-job.ipynb). Worker: [`objects_job.py`](objects_job.py).
-Run files: [`summary.json`](runs/objects-with-feelings-job/objects-20261208t202219z/summary.json), [`metrics.json`](runs/objects-with-feelings-job/objects-20261208t202219z/flux2-dev/metrics.json) (prompts, per-image times, hashes), [`job.log`](runs/objects-with-feelings-job/objects-20261208t202219z/job.log), [`job-timeline.json`](runs/objects-with-feelings-job/objects-20261208t202219z/job-timeline.json).
+Run files: [`summary.json`](runs/objects-with-feelings-job/objects-20261208t202219z/summary.json), [`metrics.json`](runs/objects-with-feelings-job/objects-20261208t202219z/flux2-dev/metrics.json) (prompts, per-image times, hashes), [`job-timeline.json`](runs/objects-with-feelings-job/objects-20261208t202219z/job-timeline.json).
 
 ### Why an H200
 
