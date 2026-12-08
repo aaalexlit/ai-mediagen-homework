@@ -1,0 +1,101 @@
+{
+  "model": "black-forest-labs/FLUX.2-dev",
+  "started_at": "2026-12-08T20:25:03+00:00",
+  "status": "done",
+  "settings": {
+    "size": "1024x1024",
+    "seed": 7,
+    "steps": 50,
+    "guidance_scale": 4.0
+  },
+  "env": {
+    "gpu": "NVIDIA H200",
+    "gpu_memory_gb": 150.1,
+    "torch": "2.13.0+cu130",
+    "cuda": "13.0",
+    "diffusers": "0.39.0",
+    "python": "3.12.3"
+  },
+  "download_s": 738.3,
+  "load_s": 21.7,
+  "latency_s": [
+    30.498,
+    28.094,
+    28.116,
+    28.127,
+    28.105,
+    28.096,
+    28.08,
+    28.103,
+    28.127,
+    28.135
+  ],
+  "assets": [
+    {
+      "file": "01-coffee-mug.png",
+      "bytes": 1304364,
+      "sha256": "f85837c7ece18b0cfcb8cc211143bf651c7e024a956b279a11d2563a864078e6",
+      "prompt": "A cute coffee mug character with a face and tiny arms, exhausted on a Monday morning, droopy eyes, sighing steam, on a kitchen counter, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel grey-blue background, no text"
+    },
+    {
+      "file": "02-toaster.png",
+      "bytes": 1351718,
+      "sha256": "9579d1db8539f41417ab1a4ff21b4ee6b4b3b971a5f313ca2d35e153e172bb34",
+      "prompt": "A cute toaster character with a face and tiny arms, madly in love, heart-shaped toast popping out, next to a shy butter dish, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel rose background, no text"
+    },
+    {
+      "file": "03-umbrella.png",
+      "bytes": 1470823,
+      "sha256": "5fe969d08f1337bef909e8d75dca6ed4655a84f0e026851a3f0786a6f0c0639c",
+      "prompt": "A cute umbrella character with a face and tiny arms, nervous before its first rainstorm, trembling, by a window with dark clouds outside, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel slate background, no text"
+    },
+    {
+      "file": "04-old-armchair.png",
+      "bytes": 1303340,
+      "sha256": "3bf483700c30f0182135462c11f8a768a3f86a11ae6b5ff136d658f8f9c03005",
+      "prompt": "A cute old armchair character with a face and tiny arms, proud and dignified, chin up, in a cozy living room, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel mustard background, no text"
+    },
+    {
+      "file": "05-single-striped-sock.png",
+      "bytes": 1448836,
+      "sha256": "8fe5a0d324c291489d5fde43e0f65828fe5a4b54ef5e054558c9b169e38dc360",
+      "prompt": "A cute single striped sock character with a face and tiny arms, jealous, glaring at a matching pair of socks, on a laundry pile, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel lilac background, no text"
+    },
+    {
+      "file": "06-smartphone.png",
+      "bytes": 1343777,
+      "sha256": "7c7f46349becf2cbea3d2b363175c736f9142a0bf4f15d093bd51145631c28d2",
+      "prompt": "A cute smartphone character with a face and tiny arms, panicking at 1 percent battery, sweating, on a nightstand far from its charger, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel pale red background, no text"
+    },
+    {
+      "file": "07-last-cookie-in-a-glass-jar.png",
+      "bytes": 1297279,
+      "sha256": "24f24fea01f952204da3519f58d665419659360a030f6610bf21d23e8f57ec04",
+      "prompt": "A cute last cookie in a glass jar character with a face and tiny arms, lonely, looking around the empty jar, on a kitchen shelf, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel warm beige background, no text"
+    },
+    {
+      "file": "08-vacuum-cleaner.png",
+      "bytes": 1346424,
+      "sha256": "351d2f68dbed4b44ea7981d7ae698cdca6e924a6f7210dc6c2ce991dbcdf3738",
+      "prompt": "A cute vacuum cleaner character with a face and tiny arms, smug and satisfied after cleaning, on a spotless rug, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel mint background, no text"
+    },
+    {
+      "file": "09-suitcase.png",
+      "bytes": 1420480,
+      "sha256": "99216c842a444bea3c42e7ead2e5a20cffc9193bbb01c1a5ae0fdcfd9feb340f",
+      "prompt": "A cute suitcase character with a face and tiny arms, bursting with excitement before a holiday, by the front door with a sun hat on top, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel sky blue background, no text"
+    },
+    {
+      "file": "10-ice-cream-cone.png",
+      "bytes": 1286490,
+      "sha256": "888f582f2cf50d5630339168f499dc8034918d24b8a0cf75d65bd2b321e88f43",
+      "prompt": "A cute ice cream cone character with a face and tiny arms, heartbroken while melting, in bright summer sunshine, claymation stop-motion style, handmade clay texture, soft warm lighting, simple pastel peach background, no text"
+    }
+  ],
+  "download_gb": 112.8,
+  "load_vram_gb": 112.65,
+  "peak_vram_gb": 115.26,
+  "finished_at": "2026-12-08T20:42:32+00:00",
+  "median_s": 28.110500000000002,
+  "wall_s": 1052.8
+}

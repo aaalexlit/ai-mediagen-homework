@@ -1,0 +1,36 @@
+{
+  "run_id": "objects-20261208t202219z",
+  "job_id": "aijob-e00skjdn28rg2111mg",
+  "platform": "gpu-h200-sxm",
+  "preset": "1gpu-16vcpu-200gb",
+  "gpu": "H200",
+  "price": {
+    "usd_per_gpu_hour": 1.924,
+    "product": "Preemptible NVIDIA\u00ae H200 NVLink",
+    "effective_time": "2026-12-08T19:26:00Z",
+    "checked_at": "2026-12-08T20:22:20+00:00"
+  },
+  "startup_s": 174.1,
+  "job_wall_s": 1227.1,
+  "models": {
+    "flux2-dev": {
+      "download_s": 738.3,
+      "download_gb": 112.8,
+      "load_s": 21.7,
+      "median_s": 28.110500000000002,
+      "peak_vram_gb": 115.26,
+      "cost": {
+        "marginal_compute_usd": 0.015023500555555555,
+        "fixed_run_usd": 0.4992245555555555,
+        "projected_compute_usd_per_asset": {
+          "1": 0.514248056111111,
+          "10": 0.0649459561111111,
+          "100": 0.02001574611111111,
+          "1000": 0.015522725111111111
+        },
+        "breakeven_assets": null
+      }
+    }
+  },
+  "job_gpu_usd_estimate": 0.6558
+}
